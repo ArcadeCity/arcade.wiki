@@ -15,3 +15,14 @@ import { useArcadeRelay } from '@arcadecity/use-arcade'
 
 const [state, actions] = useArcadeRelay()
 ```
+
+# Types
+
+## Channel
+
+- id: string
+- image: string
+- name: string
+- type: string
+
+

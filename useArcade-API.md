@@ -1,6 +1,6 @@
 ## Account creation
 
-Creates a BIP32/39 keypair according to [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md)
+Users are identified by a BIP39/32 Schnorr keypair as specified in [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md).
 
 ```
 import { createAccount } from '@arcadecity/use-arcade'

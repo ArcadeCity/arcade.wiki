@@ -25,4 +25,8 @@ const [state, actions] = useArcadeRelay()
 - name: string
 - type: string
 
+# Nostr event types (proposed)
+
+- 50 - Send message to channel
+- 51 - Create channel
 
